@@ -14,6 +14,8 @@ Route::group([
 
     // Public provider profile view
     Route::get('/profile/{id}', [ProviderProfileController::class, 'show']);
+    Route::post('/profile', [ProviderProfileController::class, 'store']);
+    
     
     // Provider utilities
     Route::get('/services', [ProviderProfileController::class, 'getServicesWithCategories']);
